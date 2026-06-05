@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Explorer Pro</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#0b1220;color:#fff}
+header{position:fixed;top:0;width:100%;z-index:1000;background:rgba(15,23,42,.85);backdrop-filter:blur(10px)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 8%}
+.logo{font-size:28px;font-weight:700;color:#38bdf8}
+.nav-links{display:flex;gap:20px;list-style:none}
+.nav-links a{text-decoration:none;color:#fff}
+.hero{height:100vh;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600') center/cover;display:flex;justify-content:center;align-items:center;text-align:center;padding:20px}
+.hero h1{font-size:64px}
+.hero p{margin:20px 0;font-size:22px}
+.btn{display:inline-block;padding:14px 28px;background:#38bdf8;color:#fff;text-decoration:none;border-radius:10px}
+section{padding:90px 8%}
+.title{text-align:center;font-size:42px;margin-bottom:40px}
+.search{display:flex;justify-content:center;gap:10px;margin-top:20px}
+.search input{padding:14px;width:300px;border:none;border-radius:10px}
+.search button{padding:14px 20px;border:none;border-radius:10px;background:#38bdf8;color:white}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+.card{background:#111827;border-radius:18px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-8px)}
+.card img{width:100%;height:220px;object-fit:cover}
+.card-content{padding:18px}
+.price{color:#38bdf8;font-size:22px;font-weight:bold}
+.stats{background:#111827}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center}
+.stat h2{font-size:48px;color:#38bdf8}
+.testimonial{background:#111827;padding:25px;border-radius:16px}
+.form{max-width:600px;margin:auto;display:flex;flex-direction:column;gap:15px}
+.form input,.form select,.form textarea{padding:14px;border-radius:10px;border:none}
+.form button{padding:14px;border:none;background:#38bdf8;color:white;border-radius:10px}
+footer{text-align:center;padding:25px;background:#111827}
+.top-btn{position:fixed;bottom:20px;right:20px;background:#38bdf8;color:#fff;border:none;padding:12px 15px;border-radius:50%;cursor:pointer}
+@media(max-width:768px){
+.hero h1{font-size:40px}
+.hero p{font-size:18px}
+.nav-links{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">RESPONSIVE WEBSITE</div>
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#destinations">Destinations</a></li>
+<li><a href="#booking">Booking</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<h1>Explore The World</h1>
+<p>Your dream destination is waiting for you.</p>
+<a href="#destinations" class="btn">Start Exploring</a>
+</div>
+</section>
+
+<section id="destinations">
+<h2 class="title">Popular Destinations</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=900"><div class="card-content"><h3>Maldives</h3><p>Luxury beach vacation.</p><div class="price">₹49,999</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=900"><div class="card-content"><h3>Paris</h3><p>Romantic city getaway.</p><div class="price">₹49,999</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=900"><div class="card-content"><h3>Dubai</h3><p>Luxury and adventure.</p><div class="price">₹39,999</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900"><div class="card-content"><h3>Switzerland</h3><p>Beautiful mountains.</p><div class="price">₹59,999</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900"><div class="card-content"><h3>Tokyo</h3><p>Modern meets tradition.</p><div class="price">₹59,999</div></div></div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1586724237569-f3d0c1dee8c6?w=900" alt="Saudi Arabia">
+<div class="card-content">
+<h3>Saudi Arabia</h3>
+<p>Explore Riyadh, Jeddah and breathtaking desert landscapes.</p>
+<div class="price">₹42,999</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="stats">
+<h2 class="title">Our Achievements</h2>
+<div class="stats-grid">
+<div class="stat"><h2>500+</h2><p>Destinations</p></div>
+<div class="stat"><h2>20K+</h2><p>Travelers</p></div>
+<div class="stat"><h2>15+</h2><p>Years Experience</p></div>
+<div class="stat"><h2>24/7</h2><p>Support</p></div>
+</div>
+</section>
+
+<section>
+<h2 class="title">Testimonials</h2>
+<div class="grid">
+<div class="testimonial">"Amazing trip planning and support!"<br><b>- Sam</b></div>
+<div class="testimonial">"Best travel experience ever."<br><b>- kam</b></div>
+<div class="testimonial">"Highly recommended agency."<br><b>- </b>maliha</div>
+</div>
+</section>
+
+<section id="booking">
+<h2 class="title">Book Your Dream Trip</h2>
+<form class="form">
+<input type="text" placeholder="Full Name">
+<input type="email" placeholder="Email">
+<select>
+<option>Select Destination</option>
+<option>Maldives</option>
+<option>Paris</option>
+<option>Dubai</option>
+<option>Bali</option>
+</select>
+<textarea rows="5" placeholder="Message"></textarea>
+<button type="button" onclick="bookTrip()">Book Now</button>
+</form>
+</section>
+
+<section id="contact">
+<h2 class="title">Contact Us</h2>
+<p style="text-align:center">Email: travel@example.com</p>
+<p style="text-align:center">Phone: +91 9876543210</p>
+</section>
+
+<footer>
+<p>© 2026 Travel Explorer Pro. All Rights Reserved.</p>
+</footer>
+
+<button class="top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+
+function bookTrip(){
+alert("Booking Request Submitted Successfully!");
+}
+</script>
+</body>
+</html>
